@@ -1,0 +1,98 @@
+{
+  "source": "D:/claude_projects/toast-effects-dump/01-light-leaks-new/15+ LL Pack.mp4",
+  "total_duration_s": 30.093061,
+  "mode": "fixed",
+  "generated_at": "2026-05-17T05:48:07.493Z",
+  "slices": [
+    {
+      "slice": 1,
+      "file": "slice-01.mp4",
+      "start": 0,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 2,
+      "file": "slice-02.mp4",
+      "start": 2.0062040666666667,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 3,
+      "file": "slice-03.mp4",
+      "start": 4.0124081333333335,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 4,
+      "file": "slice-04.mp4",
+      "start": 6.0186122,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 5,
+      "file": "slice-05.mp4",
+      "start": 8.024816266666667,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 6,
+      "file": "slice-06.mp4",
+      "start": 10.031020333333334,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 7,
+      "file": "slice-07.mp4",
+      "start": 12.0372244,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 8,
+      "file": "slice-08.mp4",
+      "start": 14.043428466666667,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 9,
+      "file": "slice-09.mp4",
+      "start": 16.049632533333334,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 10,
+      "file": "slice-10.mp4",
+      "start": 18.0558366,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 11,
+      "file": "slice-11.mp4",
+      "start": 20.062040666666668,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 12,
+      "file": "slice-12.mp4",
+      "start": 22.068244733333334,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 13,
+      "file": "slice-13.mp4",
+      "start": 24.0744488,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 14,
+      "file": "slice-14.mp4",
+      "start": 26.080652866666668,
+      "duration": 2.0062040666666667
+    },
+    {
+      "slice": 15,
+      "file": "slice-15.mp4",
+      "start": 28.086856933333333,
+      "duration": 2.0062040666666667
+    }
+  ]
+}

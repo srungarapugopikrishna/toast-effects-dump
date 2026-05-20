@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(awk -F. '{print tolower\\($NF\\)}')",
+      "Bash(git lfs *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

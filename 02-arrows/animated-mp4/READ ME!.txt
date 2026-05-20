@@ -1,0 +1,1 @@
+Use the chroma key (available in every editing software) to remove the green background and if you want to make the arrows white just add a negative filter.
